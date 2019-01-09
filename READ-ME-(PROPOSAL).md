@@ -6,7 +6,7 @@ CoderRun is a themed infinite runner combining the challenge of a runner and vis
 
 The concept of an infinite runner is there is a constantly updating state which the user must interact with in time in order to survive as long as possible.
 
-The state is initiated as an empty space with a brief introduction to the story or the game.  The is then slowly populated with increasing frequency, difficulty, and variability of challenges. 
+The state is initiated as an empty space with a brief introduction to the story.  The screen is then slowly populated with increasing frequency, difficulty, and variability of challenges. 
 
 ### Functionality & MVP  
 
