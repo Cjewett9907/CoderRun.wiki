@@ -2,7 +2,7 @@
 
 ### Background and Overview
 
-CoderRun is a themed infinite runner combining the challenge runner and visual effects of the THREE.js library.
+CoderRun is a themed infinite runner combining the challenge of a runner and visual effects of the THREE.js library.
 
 The concept of an infinite runner is there is a constantly updating state which the user must interact with in time in order to survive as long as possible.
 
